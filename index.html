@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f0d" />
+
+  <title>SKANDAJI — Huile d’olive extra vierge</title>
+  <meta name="description" content="SKANDAJI — Huile d’olive extra vierge premium. Tradition familiale, extraction à froid, qualité récompensée." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__text">SKANDAJI • Extra Virgin Olive Oil • Qualité premium</p>
+      <a class="topbar__link" href="#contact">Contact Pro</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="SKANDAJI">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">SKANDAJI</span>
+        <span class="brand__tag">Extra Virgin Olive Oil</span>
+      </a>
+
+      <input class="nav__toggle" type="checkbox" id="navToggle">
+      <label class="nav__btn" for="navToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <a href="#produits">Produits</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#awards">Médailles</a>
+        <a href="#contact" class="btn btn--sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero" aria-label="SKANDAJI hero">
+      <div class="hero__bg" role="img" aria-label="Oliveraie"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Premium • Extra vierge • Extraction à froid</p>
+          <h1>Une huile d’olive <span class="accent">familiale</span>, devenue une marque premium.</h1>
+
+          <p class="lead">
+            SKANDAJI, c’est la patience d’une famille : un savoir-faire transmis du grand-père au père,
+            puis du père au fils. Une seule idée : respecter l’olive, maîtriser le moment, et viser la qualité.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#produits">Découvrir la gamme</a>
+            <a class="btn btn--ghost" href="#awards">Nos médailles</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi">
+              <span class="kpi__n">Tradition</span>
+              <span class="kpi__t">grand-père → père → fils</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi__n">Premium</span>
+              <span class="kpi__t">image & qualité</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi__n">B2B</span>
+              <span class="kpi__t">retail • horeca • export</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero bottle (featured) -->
+        <aside class="hero__visual" aria-label="Bouteille SKANDAJI">
+          <div class="heroBottle">
+            <div class="heroBottle__media">
+              <img src="limitededition.jpg" alt="SKANDAJI Limited Edition">
+            </div>
+            <div class="heroBottle__body">
+              <h3>Limited Edition</h3>
+              <p class="muted">Série premium • sélection de la saison</p>
+              <div class="pillRow">
+                <span class="pill">Extra vierge</span>
+                <span class="pill">Sélection</span>
+                <span class="pill">Premium</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Awards bar -->
+    <section id="awards" class="awardsbar" aria-label="Récompenses SKANDAJI">
+      <div class="container awardsbar__inner">
+        <div class="award">
+          <span class="award__icon">🏅</span>
+          <div>
+            <strong>Médaille — 1</strong>
+            <span class="muted">Nom concours • année</span>
+          </div>
+        </div>
+
+        <div class="award">
+          <span class="award__icon">🏅</span>
+          <div>
+            <strong>Médaille — 2</strong>
+            <span class="muted">Nom concours • année</span>
+          </div>
+        </div>
+
+        <div class="award award--cta">
+          <span class="award__icon">📩</span>
+          <div>
+            <strong>Devenir revendeur</strong>
+            <span class="muted"><a href="#contact">Contact pro / export</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="produits" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Produits</p>
+            <h2>Trois profils, une même exigence.</h2>
+          </div>
+          <p class="muted">Robust • Sweet • Limited Edition</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="prod">
+            <div class="prod__img">
+              <img src="robust.jpg" alt="SKANDAJI Robust">
+            </div>
+            <div class="prod__body">
+              <h3>Robust</h3>
+              <p class="muted">Caractère • cuisine • amateurs de goût</p>
+              <ul class="prod__spec">
+                <li><span>Style</span><strong>Intense</strong></li>
+                <li><span>Usage</span><strong>Plats, grillades</strong></li>
+                <li><span>Marché</span><strong>Retail / Horeca</strong></li>
+              </ul>
+              <a class="link" href="#contact">Demander prix →</a>
+            </div>
+          </article>
+
+          <article class="prod prod--featured">
+            <div class="badge">Signature</div>
+            <div class="prod__img">
+              <img src="sweet.jpg" alt="SKANDAJI Sweet">
+            </div>
+            <div class="prod__body">
+              <h3>Sweet</h3>
+              <p class="muted">Doux • équilibré • parfait au quotidien</p>
+              <ul class="prod__spec">
+                <li><span>Style</span><strong>Rond</strong></li>
+                <li><span>Usage</span><strong>Salades, finition</strong></li>
+                <li><span>Marché</span><strong>Retail</strong></li>
+              </ul>
+              <a class="link" href="#about">L’histoire →</a>
+            </div>
+          </article>
+
+          <article class="prod">
+            <div class="prod__img">
+              <img src="limitededition.jpg" alt="SKANDAJI Limited Edition">
+            </div>
+            <div class="prod__body">
+              <h3>Limited Edition</h3>
+              <p class="muted">Série premium • sélection de la saison</p>
+              <ul class="prod__spec">
+                <li><span>Style</span><strong>Premium</strong></li>
+                <li><span>Usage</span><strong>Gastronomie</strong></li>
+                <li><span>Marché</span><strong>Export / B2B</strong></li>
+              </ul>
+              <a class="link" href="#awards">Récompenses →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--soft">
+      <div class="container split">
+        <div class="split__media">
+          <img src="grove.jpg" alt="Oliveraie SKANDAJI">
+        </div>
+
+        <div class="split__content">
+          <p class="eyebrow">About</p>
+          <h2>Une histoire de famille, une obsession de qualité.</h2>
+          <p class="lead lead--sm">
+            SKANDAJI est avant tout une patience familiale.
+            Chez nous, l’huile d’olive n’a jamais été “juste un produit” :
+            c’est un savoir-faire transmis du grand-père au père, puis du père au fils.
+            Chaque saison, la même discipline : respecter l’olivier, choisir le bon moment,
+            travailler proprement… et garder l’essentiel — la qualité.
+          </p>
+
+          <div class="aboutCards">
+            <div class="aboutCard">
+              <span class="aboutCard__t">Héritage</span>
+              <span class="muted">génération après génération</span>
+            </div>
+            <div class="aboutCard">
+              <span class="aboutCard__t">Discipline</span>
+              <span class="muted">process propre & stable</span>
+            </div>
+            <div class="aboutCard">
+              <span class="aboutCard__t">Ambition</span>
+              <span class="muted">premium • export</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section section--dark">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Process</p>
+            <h2>Simple, clair, professionnel.</h2>
+          </div>
+          <p class="muted">On peut détailler plus tard avec analyses.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="step">
+            <span class="step__n">01</span>
+            <div>
+              <h4>Récolte</h4>
+              <p class="muted">Sélection • tri • transport propre</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step__n">02</span>
+            <div>
+              <h4>Extraction à froid</h4>
+              <p class="muted">Hygiène • contrôle • stabilité</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step__n">03</span>
+            <div>
+              <h4>Conditionnement</h4>
+              <p class="muted">Lots • qualité premium • B2B prêt</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctaBox">
+          <div>
+            <h3>Tu veux vendre en boutique ou à l’export ?</h3>
+            <p class="muted">Écris-nous, on prépare une offre pro.</p>
+          </div>
+          <div class="ctaBox__btns">
+            <a class="btn" href="#contact">Contact</a>
+            <a class="btn btn--ghost" href="#produits">Produits</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div class="contact__left">
+          <p class="eyebrow">Contact</p>
+          <h2>Retail • Horeca • Export</h2>
+          <p class="muted">Remplace email/téléphone par les tiens.</p>
+
+          <div class="miniGrid">
+            <div class="mini">
+              <h4>Email</h4>
+              <p><a href="mailto:contact@skandaji.com">contact@skandaji.com</a></p>
+            </div>
+            <div class="mini">
+              <h4>Téléphone</h4>
+              <p><a href="tel:+21600000000">+216 00 000 000</a></p>
+            </div>
+            <div class="mini">
+              <h4>Localisation</h4>
+              <p>Tunisie</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <label>
+            <span>Nom</span>
+            <input type="text" name="name" placeholder="Votre nom" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="vous@email.com" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Votre demande (quantité, formats, pays...)"></textarea>
+          </label>
+
+          <button class="btn btn--full" type="submit">Envoyer</button>
+          <p class="muted form__note">Formulaire statique (on peut connecter plus tard).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__name">SKANDAJI</span>
+        </div>
+        <p class="muted">Huile d’olive extra vierge • Branding premium</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#produits">Produits</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="muted footer__copy">© 2026 SKANDAJI. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
