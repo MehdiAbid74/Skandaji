@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Skandaji® — L'Or de Tunisie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PP+Neue+Montreal:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<!-- Fallback fonts if PP Neue Montreal not loading -->
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ░░ CURSOR ░░ -->
+<div id="cDot"></div>
+<div id="cRing"></div>
+
+<!-- ░░ INTRO ░░ -->
+<div id="intro">
+  <div class="intro-counter" id="iCount">0</div>
+  <div class="intro-slice" id="iSlice"></div>
+  <div class="intro-brand">
+    <span id="iBrand">Skandaji</span><sup>®</sup>
+  </div>
+  <div class="intro-sub">L'Or Liquide de Tunisie</div>
+</div>
+
+<!-- ░░ NAV ░░ -->
+<header class="header" id="hdr">
+  <a href="#" class="h-logo">Skandaji<sup>®</sup></a>
+  <nav class="h-nav">
+    <a href="#story" data-text="Histoire">Histoire</a>
+    <a href="#products" data-text="Collection">Collection</a>
+    <a href="#terroir" data-text="Terroir">Terroir</a>
+    <a href="#contact" data-text="Contact">Contact</a>
+  </nav>
+  <button class="h-order" id="hOrder">
+    <span>Commander</span>
+    <svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h12M8 3l5 4-5 4" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="h-menu" id="hMenu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ░░ FULLSCREEN MENU ░░ -->
+<div class="fmenu" id="fMenu">
+  <div class="fm-bg"></div>
+  <nav class="fm-nav">
+    <a href="#story" class="fm-a"><span data-n="01">Histoire</span></a>
+    <a href="#products" class="fm-a"><span data-n="02">Collection</span></a>
+    <a href="#terroir" class="fm-a"><span data-n="03">Terroir</span></a>
+    <a href="#contact" class="fm-a"><span data-n="04">Contact</span></a>
+  </nav>
+  <div class="fm-footer">
+    <span>Extra Vierge · Pressée à Froid · Tunisie</span>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░ HERO ░░░░░░░░░░░░░░░░ -->
+<section class="hero" id="hero">
+
+  <!-- Ambient video-like background -->
+  <div class="h-ambient">
+    <img src="grove.jpg" alt="" class="h-amb-img" id="hAmbImg"/>
+    <div class="h-amb-grad"></div>
+  </div>
+
+  <!-- Giant rotating ring -->
+  <div class="h-ring-wrap" id="hRing">
+    <svg class="h-ring-svg" viewBox="0 0 600 600">
+      <defs>
+        <path id="rp" d="M300,300 m-240,0 a240,240 0 1,1 480,0 a240,240 0 1,1-480,0"/>
+      </defs>
+      <text class="h-ring-txt" font-size="13" letter-spacing="12" fill="none" stroke="rgba(200,148,44,0.25)" stroke-width="0.5">
+        <textPath href="#rp">SKANDAJI® · EXTRA VIERGE · TUNISIE · PREMIUM · PRESSÉE À FROID · RÉCOLTÉE À LA MAIN · </textPath>
+      </text>
+    </svg>
+  </div>
+
+  <!-- Centered content -->
+  <div class="h-center">
+    <div class="hc-eyebrow" id="hEye">
+      <span class="hce-line"></span>
+      <span>Extra Vierge · Tunisie</span>
+      <span class="hce-line"></span>
+    </div>
+
+    <div class="hc-title-wrap">
+      <div class="hct-overflow"><div class="hct-line" id="hL1">L'Or</div></div>
+      <div class="hct-overflow"><div class="hct-line hct-italic" id="hL2">Liquide</div></div>
+      <div class="hct-overflow"><div class="hct-line" id="hL3">de Tunisie</div></div>
+    </div>
+
+    <a href="#products" class="hc-btn" id="hBtn">
+      <div class="hcb-inner">
+        <span>Découvrir</span>
+        <span>Découvrir</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- Bottle floating right -->
+  <div class="h-bottle" id="hBottle">
+    <img src="limitededition.jpg" alt="Édition Limitée Skandaji"/>
+    <div class="hb-glow"></div>
+    <div class="hb-label">Édition Limitée</div>
+  </div>
+
+  <!-- Bottom strip -->
+  <div class="h-strip">
+    <span>500ml · Extra Vierge · Pressée à Froid</span>
+    <div class="hs-scroll">
+      <div class="hss-bar"></div>
+      <span>Scroll</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ MARQUEE ░░░░░░░░░░░░░░░░ -->
+<div class="mq">
+  <div class="mq-inner" id="mqInner">
+    <span>Extra Vierge</span><i>—</i>
+    <span>Pressée à Froid</span><i>—</i>
+    <span>Récoltée à la Main</span><i>—</i>
+    <span>Premium Quality</span><i>—</i>
+    <span>Skandaji®</span><i>—</i>
+    <span>Tunisie</span><i>—</i>
+    <span>Extra Vierge</span><i>—</i>
+    <span>Pressée à Froid</span><i>—</i>
+    <span>Récoltée à la Main</span><i>—</i>
+    <span>Premium Quality</span><i>—</i>
+    <span>Skandaji®</span><i>—</i>
+    <span>Tunisie</span><i>—</i>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░ STORY ░░░░░░░░░░░░░░░░ -->
+<section class="story" id="story">
+
+  <div class="st-num s-reveal">001</div>
+
+  <div class="st-grid">
+    <div class="st-left s-reveal">
+      <div class="stl-label">Notre Histoire</div>
+      <h2 class="stl-h2">Une passion<br><em>transmise<br>depuis des<br>siècles</em></h2>
+      <div class="stl-rule"></div>
+      <p>Au cœur des paysages dorés de Tunisie, les oliveraies Skandaji perpétuent un savoir-faire ancestral transmis de génération en génération.</p>
+      <p>Nos oliviers, certains âgés de plusieurs siècles, produisent des olives aux caractères uniques. Cueillis à la main, pressés dans les 24 heures pour que chaque goutte soit parfaite.</p>
+      <a href="#terroir" class="stl-link">
+        <span>Explorer notre terroir</span>
+        <div class="stl-arrow">→</div>
+      </a>
+    </div>
+
+    <div class="st-right">
+      <div class="str-main s-reveal" data-delay="100">
+        <img src="grove.jpg" alt="Oliveraie"/>
+        <div class="strm-badge">
+          <svg viewBox="0 0 160 160">
+            <defs><path id="bp" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1-120,0"/></defs>
+            <text fill="rgba(200,148,44,0.9)" font-size="11.5" letter-spacing="4.5" font-family="Syne, sans-serif">
+              <textPath href="#bp">SKANDAJI® · TUNISIE · PREMIUM ·</textPath>
+            </text>
+          </svg>
+          <span>✦</span>
+        </div>
+      </div>
+      <div class="str-float s-reveal" data-delay="200">
+        <img src="hero.jpg" alt="Récolte"/>
+      </div>
+    </div>
+  </div>
+
+  <div class="st-stats">
+    <div class="sts s-reveal" data-delay="0">
+      <span class="sts-v">500<sup>+</sup></span>
+      <span class="sts-l">Ans d'histoire</span>
+    </div>
+    <div class="sts-div s-reveal" data-delay="100"></div>
+    <div class="sts s-reveal" data-delay="150">
+      <span class="sts-v">24h</span>
+      <span class="sts-l">Récolte → Pression</span>
+    </div>
+    <div class="sts-div s-reveal" data-delay="200"></div>
+    <div class="sts s-reveal" data-delay="250">
+      <span class="sts-v">100%</span>
+      <span class="sts-l">Pressée à froid</span>
+    </div>
+    <div class="sts-div s-reveal" data-delay="300"></div>
+    <div class="sts s-reveal" data-delay="350">
+      <span class="sts-v">3</span>
+      <span class="sts-l">Variétés d'oliviers</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ PRODUCTS ░░░░░░░░░░░░░░░░ -->
+<section class="products" id="products">
+
+  <div class="pr-head">
+    <div class="prh-left">
+      <span class="prh-n">002</span>
+      <h2 class="prh-h2">La<br><em>Collection</em></h2>
+    </div>
+    <p class="prh-desc s-reveal">Trois huiles, trois caractères,<br>une même exigence d'excellence.</p>
+  </div>
+
+  <div class="pr-cards">
+
+    <!-- ROBUSTE -->
+    <div class="prc" data-tilt>
+      <div class="prc-img">
+        <img src="robust.jpg" alt="Robuste"/>
+        <div class="prc-img-over">
+          <span style="background:#7A1515">Robuste · Intense</span>
+        </div>
+      </div>
+      <div class="prc-body">
+        <div class="prcb-top">
+          <span class="prcb-n">01</span>
+          <span class="prcb-meta">Leccino · 500ml</span>
+        </div>
+        <h3>Skandaji <em>Robuste</em></h3>
+        <p>Caractère affirmé, arômes d'herbe fraîche, artichaut et amertume persistante.</p>
+        <div class="prcb-tags">
+          <span>Artichaut</span><span>Herbe fraîche</span><span>Intense</span>
+        </div>
+        <button class="prcb-btn">Commander →</button>
+      </div>
+    </div>
+
+    <!-- LIMITED EDITION — HERO CARD -->
+    <div class="prc prc--hero" data-tilt>
+      <div class="prc-ribbon">★ Édition Limitée</div>
+      <div class="prc-img prc-img--tall">
+        <img src="limitededition.jpg" alt="Édition Limitée"/>
+        <div class="prc-img-over">
+          <span style="background:#1a1610;color:#E5B550">Numérotée · Collection Artiste</span>
+        </div>
+      </div>
+      <div class="prc-body">
+        <div class="prcb-top">
+          <span class="prcb-n">02</span>
+          <span class="prcb-meta">Collection Artiste · 500ml</span>
+        </div>
+        <h3>Skandaji <em>Limited</em></h3>
+        <p>Sélection des meilleures olives. Design exclusif signé artiste tunisien. Production numérotée.</p>
+        <div class="prcb-tags">
+          <span>Excellence</span><span>Art</span><span>Collection</span>
+        </div>
+        <button class="prcb-btn prcb-btn--g">Commander →</button>
+      </div>
+    </div>
+
+    <!-- DOUCE -->
+    <div class="prc" data-tilt>
+      <div class="prc-img">
+        <img src="sweet.jpg" alt="Douce"/>
+        <div class="prc-img-over">
+          <span style="background:#185A50">Douce · Légère</span>
+        </div>
+      </div>
+      <div class="prc-body">
+        <div class="prcb-top">
+          <span class="prcb-n">03</span>
+          <span class="prcb-meta">Chétoui · 500ml</span>
+        </div>
+        <h3>Skandaji <em>Douce</em></h3>
+        <p>Pomme verte et amande fraîche, finesse absolue pour plats délicats.</p>
+        <div class="prcb-tags">
+          <span>Pomme verte</span><span>Amande</span><span>Finesse</span>
+        </div>
+        <button class="prcb-btn">Commander →</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ FULLSCREEN ░░░░░░░░░░░░░░░░ -->
+<section class="fullscreen">
+  <img src="hero.jpg" alt="" class="fs-img" id="fsImg"/>
+  <div class="fs-over"></div>
+  <div class="fs-content">
+    <div class="fsc-tag s-reveal">Philosophie Skandaji</div>
+    <blockquote class="fsc-q s-reveal" data-delay="100">
+      "Chaque bouteille est<br><em>une lettre d'amour</em><br>à la Méditerranée"
+    </blockquote>
+    <div class="fsc-rule s-reveal" data-delay="200"></div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ TERROIR ░░░░░░░░░░░░░░░░ -->
+<section class="terroir" id="terroir">
+  <div class="ter-img-col">
+    <img src="grove.jpg" alt="Terroir" class="ter-img" id="terImg"/>
+    <div class="ter-img-num">003</div>
+  </div>
+  <div class="ter-content">
+    <div class="tc-label s-reveal">Terroir & Savoir-Faire</div>
+    <h2 class="tc-h2 s-reveal">Un sol unique,<br><em>une identité</em></h2>
+    <div class="tc-process">
+      <div class="tcp s-reveal" data-delay="0">
+        <div class="tcp-icon">01</div>
+        <div>
+          <h4>Récolte à la main</h4>
+          <p>Chaque olive cueillie au moment optimal de maturité pour préserver ses arômes et polyphénols.</p>
+        </div>
+      </div>
+      <div class="tcp s-reveal" data-delay="100">
+        <div class="tcp-icon">02</div>
+        <div>
+          <h4>Pression à froid · 24h</h4>
+          <p>Dans les 24h suivant la récolte pour garantir une qualité extra vierge irréprochable.</p>
+        </div>
+      </div>
+      <div class="tcp s-reveal" data-delay="200">
+        <div class="tcp-icon">03</div>
+        <div>
+          <h4>Filtration naturelle</h4>
+          <p>Limpide, pure, sans altération des précieux antioxydants naturels.</p>
+        </div>
+      </div>
+      <div class="tcp s-reveal" data-delay="300">
+        <div class="tcp-icon">04</div>
+        <div>
+          <h4>Mise en bouteille artisanale</h4>
+          <p>Bouteilles sombres scellées à la main pour protéger chaque goutte.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ LABELS ░░░░░░░░░░░░░░░░ -->
+<section class="labels s-reveal">
+  <div class="lab-copy">
+    <span class="lab-tag">004 — Design & Identité</span>
+    <h2>Trois labels,<br><em>une signature</em></h2>
+    <p>Chaque variété possède son identité visuelle distinctive — de l'arbre millénaire gravé à l'œuvre d'art de l'édition limitée.</p>
+  </div>
+  <div class="lab-img">
+    <img src="label.png" alt="Labels Skandaji"/>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ CONTACT ░░░░░░░░░░░░░░░░ -->
+<section class="contact" id="contact">
+  <div class="con-header s-reveal">
+    <span>005 — Contact</span>
+    <h2>Travaillons<br><em>ensemble</em></h2>
+    <p>Distributeurs, restaurateurs, épiceries fines — nous construisons des partenariats d'excellence fondés sur la qualité.</p>
+    <a href="mailto:contact@skandaji.com" class="con-mail">contact@skandaji.com ↗</a>
+  </div>
+  <div class="con-form s-reveal" data-delay="150">
+    <div class="cf-row">
+      <div class="cf-f">
+        <label>Nom complet</label>
+        <input type="text" placeholder="Jean Dupont"/>
+      </div>
+      <div class="cf-f">
+        <label>Email</label>
+        <input type="email" placeholder="vous@societe.fr"/>
+      </div>
+    </div>
+    <div class="cf-f">
+      <label>Société / Activité</label>
+      <input type="text" placeholder="Épicerie fine, Restaurant, Distributeur…"/>
+    </div>
+    <div class="cf-f">
+      <label>Message</label>
+      <textarea placeholder="Décrivez votre projet ou besoin…"></textarea>
+    </div>
+    <button class="con-btn" id="conBtn">
+      <div class="con-btn-inner">
+        <span>Envoyer le message</span>
+        <svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9h14M10 4l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </button>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░ FOOTER ░░░░░░░░░░░░░░░░ -->
+<footer class="footer">
+  <div class="ft-main">
+    <div class="ft-brand">
+      <div class="ft-logo">Skandaji<sup>®</sup></div>
+      <p>Huile d'olive extra vierge premium,<br>issue des oliveraies ancestrales de Tunisie.</p>
+    </div>
+    <div class="ft-cols">
+      <div class="ftc">
+        <h5>Navigation</h5>
+        <a href="#story">Notre Histoire</a>
+        <a href="#products">Collection</a>
+        <a href="#terroir">Terroir</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="ftc">
+        <h5>Nos Huiles</h5>
+        <a href="#">Skandaji Robuste</a>
+        <a href="#">Skandaji Douce</a>
+        <a href="#">Édition Limitée</a>
+      </div>
+      <div class="ftc">
+        <h5>Suivez-nous</h5>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span>© 2025 Skandaji® · Tous droits réservés</span>
+    <span>Premium · Extra Vierge · Tunisie</span>
+  </div>
+</footer>
+
+<script>
+/* ─── INTRO ─── */
+(()=>{
+  const cnt = document.getElementById('iCount');
+  const slice = document.getElementById('iSlice');
+  const intro = document.getElementById('intro');
+  let n = 0;
+  const iv = setInterval(()=>{
+    n = Math.min(n + Math.floor(Math.random()*12+4), 100);
+    cnt.textContent = String(n).padStart(2,'0');
+    slice.style.height = n+'%';
+    if(n>=100){
+      clearInterval(iv);
+      setTimeout(()=>{
+        intro.classList.add('out');
+        document.body.classList.add('ready');
+      }, 500);
+    }
+  }, 60);
+})();
+
+/* ─── CURSOR ─── */
+const cDot=document.getElementById('cDot'), cRing=document.getElementById('cRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX; my=e.clientY;
+  cDot.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`;
+});
+(()=>{function r(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cRing.style.transform=`translate(${rx}px,${ry}px) translate(-50%,-50%)`;requestAnimationFrame(r);}r();})();
+document.querySelectorAll('a,button,[data-tilt]').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cDot.classList.add('s');cRing.classList.add('s');});
+  el.addEventListener('mouseleave',()=>{cDot.classList.remove('s');cRing.classList.remove('s');});
+});
+
+/* ─── HEADER ─── */
+const hdr=document.getElementById('hdr');
+window.addEventListener('scroll',()=>hdr.classList.toggle('on',window.scrollY>60),{passive:true});
+
+/* ─── MENU ─── */
+const hMenu=document.getElementById('hMenu'), fMenu=document.getElementById('fMenu');
+hMenu.addEventListener('click',()=>{hMenu.classList.toggle('x');fMenu.classList.toggle('open');});
+fMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{hMenu.classList.remove('x');fMenu.classList.remove('open');}));
+
+/* ─── SMOOTH SCROLL ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+  });
+});
+
+/* ─── PARALLAX ─── */
+const pEls=[
+  {id:'hAmbImg',f:0.22,ref:'.hero'},
+  {id:'fsImg',f:0.2,ref:'.fullscreen'},
+  {id:'terImg',f:0.18,ref:'.ter-img-col'},
+];
+window.addEventListener('scroll',()=>{
+  pEls.forEach(({id,f,ref})=>{
+    const el=document.getElementById(id);
+    if(!el) return;
+    const wrap=document.querySelector(ref);
+    if(!wrap) return;
+    const r=wrap.getBoundingClientRect();
+    if(r.bottom>0&&r.top<window.innerHeight)
+      el.style.transform=`translateY(${-r.top*f}px) scale(1.2)`;
+  });
+  // Rotate ring with scroll
+  const ring=document.getElementById('hRing');
+  if(ring) ring.style.transform=`translate(-50%,-50%) rotate(${window.scrollY*0.03}deg)`;
+},{passive:true});
+
+/* ─── TILT EFFECT ─── */
+document.querySelectorAll('[data-tilt]').forEach(el=>{
+  el.addEventListener('mousemove',e=>{
+    const r=el.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    el.style.transform=`perspective(800px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateZ(8px)`;
+  });
+  el.addEventListener('mouseleave',()=>el.style.transform='');
+});
+
+/* ─── SCROLL REVEAL ─── */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const d=+(e.target.dataset.delay||0);
+      setTimeout(()=>e.target.classList.add('in'),d);
+      io.unobserve(e.target);
+    }
+  });
+},{threshold:0.1});
+document.querySelectorAll('.s-reveal').forEach(el=>io.observe(el));
+
+/* ─── MAGNETIC BUTTON ─── */
+const magBtns=document.querySelectorAll('.h-order,.con-btn');
+magBtns.forEach(btn=>{
+  btn.addEventListener('mousemove',e=>{
+    const r=btn.getBoundingClientRect();
+    const x=(e.clientX-r.left-r.width/2)*0.35;
+    const y=(e.clientY-r.top-r.height/2)*0.35;
+    btn.style.transform=`translate(${x}px,${y}px)`;
+  });
+  btn.addEventListener('mouseleave',()=>btn.style.transform='');
+});
+
+/* ─── HERO ANIMATIONS ─── */
+setTimeout(()=>{
+  ['hL1','hL2','hL3','hEye','hBtn','hBottle'].forEach((id,i)=>{
+    const el=document.getElementById(id);
+    if(el){setTimeout(()=>el.classList.add('show'),i*150);}
+  });
+},2200);
+</script>
+</body>
+</html>
